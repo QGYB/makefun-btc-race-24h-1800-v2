@@ -89,6 +89,7 @@ await runBars({
       const orders = buy(state.cash);
       if (orders.length > 0) {
         reentered = true;
+        // Measure the new ride's hard stop and trail activation from the breakout close.
         reference = close;
         peak = close;
       }
